@@ -23,5 +23,10 @@ Press Ctrl+C to stop.
 ```bash
 python rose_for_you.py
 ```
+### heartbeat.py
+
+```bash
+python heartbeat.py
+```
 
 Press Ctrl+C to stop. To change the words: `python rose_for_you.py "your words"`
